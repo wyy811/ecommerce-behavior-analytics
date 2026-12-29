@@ -5,6 +5,7 @@
 ## 文档规划
 
 - 开发文档：见根目录 [README.md](../README.md)
+- 数据集下载说明：[dataset-download.md](dataset-download.md)
 - 接口文档：后端 API 定义与示例
 - 架构设计：系统架构图与模块划分说明
 - 数据库设计：表结构与字段说明（转化漏斗、活跃趋势、ALS 推荐、异常高频用户）
