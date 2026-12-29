@@ -20,14 +20,14 @@ agent/
 
 | 工具名 | 功能 | 参数 |
 | ------ | ---- | ---- |
-| `query_avg_charges` | 按疾病/年龄段查平均费用 | disease, age_group |
-| `query_los_trend` | 按年份查平均住院天数 | year |
-| `query_anomaly` | 查异常费用记录 | threshold |
-| `query_risk` | 查高风险预测结果 | age_group |
+| `query_funnel` | 按商品类目/日期查转化漏斗及转化率 | category_id, stat_date |
+| `query_trend` | 按小时/天查活跃趋势（PV/UV） | granularity, stat_date |
+| `query_recommend` | 查用户 Top-N 商品推荐 | user_id, top_k |
+| `query_anomaly_users` | 查异常高频用户 | threshold, stat_date |
 
 ## 对话链路
 
-1. 用户提问
+1. 用户提问（如“某类商品加购到购买的转化率是多少？”）
 2. LLM 解析意图
 3. 选择工具并提取参数
 4. 调用后端查询函数

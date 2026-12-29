@@ -16,9 +16,11 @@ api/
 
 | 方法 | 路径 | 说明 |
 | ---- | ---- | ---- |
-| GET | `/api/dashboard/overview` | 总记录数、平均住院天数、总费用等概览指标 |
-| GET | `/api/dashboard/charges-by-age` | 各年龄段平均费用（柱状图） |
-| GET | `/api/analysis/anomaly` | Z-Score 异常检测结果 |
+| GET | `/api/dashboard/overview` | 总行为数、活跃用户数、商品数、整体转化率等概览指标 |
+| GET | `/api/dashboard/behavior-funnel` | 浏览→收藏→加购→购买各环节行为数与转化率 |
+| GET | `/api/dashboard/activity-trend` | 按小时/天的活跃趋势（PV、UV） |
+| GET | `/api/analysis/anomaly` | Z-Score 异常高频用户检测结果 |
+| GET | `/api/analysis/recommend` | 用户 Top-N 商品推荐（ALS） |
 | POST | `/api/chat/query` | Agent 自然语言问答 |
 
 ## 说明

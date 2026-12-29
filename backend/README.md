@@ -16,7 +16,7 @@ backend/
 ├── etl/
 │   └── clean.py            # 数据清洗
 ├── spark/
-│   └── jobs/               # 聚合、异常检测、风险预测任务
+│   └── jobs/               # 漏斗聚合、活跃趋势、ALS 推荐、异常检测
 └── agent/
     ├── graph.py            # LangGraph 编排
     └── tools.py            # Agent 工具定义
@@ -27,9 +27,9 @@ backend/
 | 模块 | 职责 |
 | ---- | ---- |
 | api | 对外提供 REST / SSE 接口 |
-| db | 数据库连接与 ORM 模型（hospital_summary、risk_prediction、chat_session） |
-| etl | 原始 CSV 清洗、校验、入库 |
-| spark | PySpark local 模式聚合分析与 MLlib 预测 |
+| db | 数据库连接与 ORM 模型（funnel_summary、active_trend、recommendation、anomaly_user、chat_session） |
+| etl | 电商用户行为日志清洗、校验、入库 |
+| spark | PySpark local 模式转化漏斗、活跃趋势、ALS 推荐与 Z-Score 异常检测 |
 | agent | 自然语言 → 意图识别 → 工具调用 → 结果格式化 |
 
 ## 启动步骤
@@ -47,7 +47,7 @@ uvicorn main:app --reload --port 8000
 ## 配置项（config.py）
 
 ```python
-DB_URL = "mysql+pymysql://root:password@localhost:3306/medical"
+DB_URL = "mysql+pymysql://root:password@localhost:3306/ecommerce"
 GLM_API_KEY = "your-api-key"
 SPARK_MASTER = "local[*]"
 ```
