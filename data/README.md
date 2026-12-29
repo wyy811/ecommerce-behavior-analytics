@@ -13,7 +13,11 @@ data/
 
 ## 数据源
 
-淘宝用户行为数据集（阿里云天池公开数据集 UserBehavior），约 1 亿条用户行为记录，CSV 格式。
+淘宝用户行为数据集（阿里云天池公开数据集 UserBehavior，数据集编号 649），约 1 亿条用户行为记录，CSV 格式。
+
+- 下载地址：<https://tianchi.aliyun.com/dataset/649>（文件 `UserBehavior.csv.zip`，905.80 MB）
+- 完整下载、校验、放置说明见 [docs/dataset-download.md](../docs/dataset-download.md)
+- 原始数据体积大，`data/raw/`、`data/cleaned/`、`data/sample/*.csv` 已在 `.gitignore` 中忽略，不随仓库提交
 
 ## 核心字段
 

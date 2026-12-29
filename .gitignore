@@ -1,0 +1,14 @@
+# 数据文件不入库：原始数据体积大，按 docs/dataset-download.md 自行下载
+data/raw/
+data/cleaned/
+data/sample/*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+
+# 依赖与构建
+node_modules/
+dist/
+.venv/
+.env
