@@ -6,9 +6,10 @@
 
 | 文件 | 职责 |
 | ---- | ---- |
-| `StatCard.vue` | 指标卡，展示总记录数、平均住院天数、总费用等 |
-| `BarChart.vue` | ECharts 柱状图，如各年龄段平均费用 |
-| `PieChart.vue` | ECharts 饼图，如支付方式分布 |
+| `StatCard.vue` | 指标卡，展示总行为数、活跃用户数、转化率等 |
+| `FunnelChart.vue` | ECharts 转化漏斗图，展示浏览→收藏→加购→购买各环节转化 |
+| `BarChart.vue` | ECharts 柱状图，如各类目行为数对比 |
+| `LineChart.vue` | ECharts 折线图，展示按小时/天的活跃趋势（PV、UV） |
 | `ChatBubble.vue` | 对话气泡，展示用户与助手消息 |
 
 ## 说明
